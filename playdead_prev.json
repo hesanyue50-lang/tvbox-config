@@ -1,11 +1,5 @@
 {
- "https://api.ddapi.cc/api.php/provide/vod/": "cdn:v.didibo2.com",
- "https://api.niuniuzy.me/api.php/provide/vod/": "cdn:v15.gghijk.com,v13.gghijk.com",
- "https://api.zuidapi.com/api.php/provide/vod/": "cdn:v15.zuidazym3u8.com",
- "https://api.zuidapi.com/api.php/provide/vod/?ac=list": "cdn:v15.zuidazym3u8.com,v13.zuidazym3u8.com",
- "https://www.gdlsp.com/api/json.php": "cdn:video11.balecao.com",
- "https://www.kxgav.com/api/json.php": "cdn:video34.bpzy1.com",
- "https://www.msnii.com/api/json.php": "cdn:video.msn17.com",
- "https://www.pgxdy.com/api/json.php": "cdn:video30.hav36.com",
- "https://www.xrbsp.com/api/json.php": "cdn:video6.avnyg.com"
+ "https://api.niuniuzy.me/api.php/provide/vod/": "cdn:v15.gghijk.com",
+ "https://api.zuidapi.com/api.php/provide/vod/": "cdn:v14.zuidazym3u8.com,v13.zuidazym3u8.com",
+ "https://api.zuidapi.com/api.php/provide/vod/?ac=list": "cdn:v15.zuidazym3u8.com"
 }
