@@ -1,1 +1,6 @@
-{}
+{
+ "http://api.ffzyapi.com/api.php/provide/vod/at/xml/": 0.28,
+ "https://360zyzz.com/api.php/provide/vod/at/xml/": 0.32,
+ "https://api.wujinapi.me/api.php/provide/vod/at/xml/": 0.01,
+ "https://tyyszyapi.com/api.php/provide/vod/at/xml/": 0.25
+}
