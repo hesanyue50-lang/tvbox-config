@@ -1,5 +1,5 @@
 {
- "https://api.niuniuzy.me/api.php/provide/vod/": "cdn:v15.gghijk.com",
- "https://api.zuidapi.com/api.php/provide/vod/": "cdn:v14.zuidazym3u8.com,v13.zuidazym3u8.com",
- "https://api.zuidapi.com/api.php/provide/vod/?ac=list": "cdn:v15.zuidazym3u8.com"
+ "https://api.zuidapi.com/api.php/provide/vod/": "cdn:v15.zuidazym3u8.com",
+ "https://api.zuidapi.com/api.php/provide/vod/?ac=list": "cdn:v15.zuidazym3u8.com",
+ "https://cj.yayazy.net/api.php/provide/vod/": "cdn:v15.rstuuv.com"
 }
