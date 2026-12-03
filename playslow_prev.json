@@ -1,6 +1,9 @@
 {
- "http://api.ffzyapi.com/api.php/provide/vod/at/xml/": 0.28,
- "https://360zyzz.com/api.php/provide/vod/at/xml/": 0.32,
- "https://api.wujinapi.me/api.php/provide/vod/at/xml/": 0.01,
- "https://tyyszyapi.com/api.php/provide/vod/at/xml/": 0.25
+ "http://api.ffzyapi.com/api.php/provide/vod/at/xml/": 0.14,
+ "https://360zyzz.com/api.php/provide/vod/at/xml/": 0.23,
+ "https://api.guangsuapi.com/api.php/provide/vod/at/xml/": 0.32,
+ "https://api.wujinapi.me/api.php/provide/vod/at/xml/": 0.02,
+ "https://hhzyapi.com/api.php/provide/vod/at/xml/": 0.26,
+ "https://tyyszyapi.com/api.php/provide/vod/at/xml/": 0.15,
+ "https://www.huyaapi.com/api.php/provide/vod/at/xml/": 0.32
 }
