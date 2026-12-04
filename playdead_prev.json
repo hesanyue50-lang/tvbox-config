@@ -1,5 +1,1 @@
-{
- "https://api.niuniuzy.me/api.php/provide/vod/": "cdn:v13.gghijk.com,v14.gghijk.com",
- "https://api.zuidapi.com/api.php/provide/vod/": "cdn:v13.zuidazym3u8.com,v14.zuidazym3u8.com",
- "https://api.zuidapi.com/api.php/provide/vod/?ac=list": "cdn:v13.zuidazym3u8.com,v14.zuidazym3u8.com"
-}
+{}
