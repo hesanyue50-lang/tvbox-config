@@ -1,1 +1,6 @@
-{}
+{
+ "https://api.ddapi.cc/api.php/provide/vod/": "cdn:v.didibo2.com",
+ "https://api.niuniuzy.me/api.php/provide/vod/": "cdn:v15.gghijk.com",
+ "https://api.zuidapi.com/api.php/provide/vod/": "cdn:v15.zuidazym3u8.com",
+ "https://caiji.maotaizy.cc/api.php/provide/vod/": "cdn:vodcnd16.tix8opu.cn,vodcnd17.tix8opu.cn"
+}
